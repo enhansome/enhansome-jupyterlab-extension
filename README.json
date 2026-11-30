@@ -238,7 +238,7 @@
             "open_issues": 31,
             "owner": "jupyterlab",
             "repo": "jupyterlab-latex",
-            "stars": 684,
+            "stars": 683,
             "topics": [
               "jupyterlab",
               "jupyterlab-extension",
@@ -747,7 +747,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-24T16:03:13Z",
-            "open_issues": 142,
+            "open_issues": 144,
             "owner": "jupytext",
             "repo": "jupytext",
             "stars": 7284,
@@ -779,7 +779,7 @@
             "id": 143883226,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-08T15:33:47Z",
+            "last_commit": "2026-11-29T16:09:05Z",
             "open_issues": 2,
             "owner": "timkpaine",
             "repo": "jupyterlab-email",
@@ -850,7 +850,7 @@
             "id": 143177684,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-08T15:35:50Z",
+            "last_commit": "2026-11-29T16:09:41Z",
             "open_issues": 1,
             "owner": "timkpaine",
             "repo": "jupyterlab-commands",
@@ -1013,7 +1013,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T07:50:59.509Z",
+    "last_updated": "2026-11-30T08:52:15.145Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A curated list of awesome Jupyterlab extension projects. 🌠 Detailed introduction with images.",
@@ -1025,7 +1025,7 @@
       "open_issues": 1,
       "owner": "Yogayu",
       "repo": "awesome-jupyterlab-extension",
-      "stars": 261,
+      "stars": 260,
       "topics": [
         "awesome",
         "awesome-list",
