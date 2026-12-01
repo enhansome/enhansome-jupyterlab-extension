@@ -306,7 +306,7 @@
             "id": 258549475,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-07-28T17:36:46Z",
+            "last_commit": "2026-12-01T03:35:37Z",
             "open_issues": 0,
             "owner": "timkpaine",
             "repo": "jupyterlab_templates",
@@ -549,7 +549,7 @@
             "language": "TypeScript",
             "license": "BSD-3-Clause",
             "last_commit": "2026-08-19T07:43:12Z",
-            "open_issues": 811,
+            "open_issues": 812,
             "owner": "jupyter-widgets",
             "repo": "ipywidgets",
             "stars": 3337,
@@ -746,11 +746,11 @@
             "id": 137444487,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-24T16:03:13Z",
-            "open_issues": 144,
+            "last_commit": "2026-12-01T01:37:50Z",
+            "open_issues": 147,
             "owner": "jupytext",
             "repo": "jupytext",
-            "stars": 7284,
+            "stars": 7283,
             "topics": [
               "hydrogen",
               "jupyter-notebook",
@@ -1013,7 +1013,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T08:52:15.145Z",
+    "last_updated": "2026-12-01T16:28:46.361Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A curated list of awesome Jupyterlab extension projects. 🌠 Detailed introduction with images.",
