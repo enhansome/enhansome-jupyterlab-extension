@@ -15,7 +15,7 @@
             "language": "TypeScript",
             "license": "NOASSERTION",
             "last_commit": "2026-06-10T10:12:19Z",
-            "open_issues": 100,
+            "open_issues": 101,
             "owner": "jupyter",
             "repo": "nbdime",
             "stars": 2847,
@@ -59,7 +59,7 @@
             "open_issues": 33,
             "owner": "jupyterlab",
             "repo": "jupyterlab-github",
-            "stars": 438,
+            "stars": 437,
             "topics": [
               "git",
               "github",
@@ -747,10 +747,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-12-01T01:37:50Z",
-            "open_issues": 147,
+            "open_issues": 149,
             "owner": "jupytext",
             "repo": "jupytext",
-            "stars": 7283,
+            "stars": 7284,
             "topics": [
               "hydrogen",
               "jupyter-notebook",
@@ -779,7 +779,7 @@
             "id": 143883226,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T16:09:05Z",
+            "last_commit": "2026-12-02T00:09:14Z",
             "open_issues": 2,
             "owner": "timkpaine",
             "repo": "jupyterlab-email",
@@ -850,7 +850,7 @@
             "id": 143177684,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T16:09:41Z",
+            "last_commit": "2026-12-01T17:55:48Z",
             "open_issues": 1,
             "owner": "timkpaine",
             "repo": "jupyterlab-commands",
@@ -1013,7 +1013,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T16:28:46.361Z",
+    "last_updated": "2026-12-02T21:53:40.119Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A curated list of awesome Jupyterlab extension projects. 🌠 Detailed introduction with images.",
